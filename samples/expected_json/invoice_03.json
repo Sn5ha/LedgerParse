@@ -1,0 +1,33 @@
+{
+  "vendor": "Greenfield Hardware",
+  "invoice_number": "GH-88213",
+  "invoice_date": "2026-11-05",
+  "due_date": "2026-12-05",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Garden Hose 50ft",
+      "quantity": 3,
+      "unit_price": 24.99,
+      "amount": 74.97
+    },
+    {
+      "description": "Pruning Shears",
+      "quantity": 2,
+      "unit_price": 18.5,
+      "amount": 37.0
+    },
+    {
+      "description": "Work Gloves",
+      "quantity": 8,
+      "unit_price": 6.25,
+      "amount": 50.0
+    }
+  ],
+  "subtotal": 161.97,
+  "tax": 12.96,
+  "total": 174.93,
+  "tax_rate": 8,
+  "discount": null,
+  "shipping": null
+}

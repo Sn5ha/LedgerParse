@@ -1,0 +1,27 @@
+{
+  "vendor": "Kestrel Logistics",
+  "invoice_number": "KL-7719",
+  "invoice_date": "2026-11-02",
+  "due_date": "2026-11-30",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Pallet transport",
+      "quantity": 3,
+      "unit_price": 210.0,
+      "amount": 630.0
+    },
+    {
+      "description": "Customs handling",
+      "quantity": 1,
+      "unit_price": 85.0,
+      "amount": 85.0
+    }
+  ],
+  "subtotal": 715.0,
+  "tax": 135.85,
+  "total": 890.85,
+  "tax_rate": 19,
+  "discount": null,
+  "shipping": 40.0
+}

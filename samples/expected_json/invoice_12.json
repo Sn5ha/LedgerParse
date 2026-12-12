@@ -1,0 +1,27 @@
+{
+  "vendor": "Delta Print House",
+  "invoice_number": "DPH-640",
+  "invoice_date": "2026-12-01",
+  "due_date": "2026-12-16",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Flyers A5 (500)",
+      "quantity": 2,
+      "unit_price": 1250.0,
+      "amount": 2500.0
+    },
+    {
+      "description": "Banner 6x3ft",
+      "quantity": 1,
+      "unit_price": 980.0,
+      "amount": 980.0
+    }
+  ],
+  "subtotal": 3480.0,
+  "tax": null,
+  "total": 4106.4,
+  "tax_rate": null,
+  "discount": null,
+  "shipping": null
+}

@@ -1,0 +1,33 @@
+{
+  "vendor": "Maple Leaf Trading",
+  "invoice_number": "MLT-3307",
+  "invoice_date": "2026-11-25",
+  "due_date": "2026-12-25",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Oak Shelf Unit",
+      "quantity": 2,
+      "unit_price": 149.0,
+      "amount": 298.0
+    },
+    {
+      "description": "Brass Handles Set",
+      "quantity": 10,
+      "unit_price": 12.4,
+      "amount": 124.0
+    },
+    {
+      "description": "Wood Varnish 1L",
+      "quantity": 4,
+      "unit_price": 22.75,
+      "amount": 91.0
+    }
+  ],
+  "subtotal": 513.0,
+  "tax": 92.34,
+  "total": 554.04,
+  "tax_rate": 20,
+  "discount": 51.3,
+  "shipping": null
+}

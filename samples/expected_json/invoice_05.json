@@ -1,0 +1,45 @@
+{
+  "vendor": "Orchid Electronics",
+  "invoice_number": "OE-5530",
+  "invoice_date": "2026-10-12",
+  "due_date": "2026-10-27",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "LED Bulb 9W",
+      "quantity": 20,
+      "unit_price": 85.0,
+      "amount": 1700.0
+    },
+    {
+      "description": "Extension Board",
+      "quantity": 5,
+      "unit_price": 340.0,
+      "amount": 1700.0
+    },
+    {
+      "description": "HDMI Cable 2m",
+      "quantity": 4,
+      "unit_price": 199.0,
+      "amount": 796.0
+    },
+    {
+      "description": "USB Charger",
+      "quantity": 6,
+      "unit_price": 450.0,
+      "amount": 2700.0
+    },
+    {
+      "description": "Power Strip",
+      "quantity": 2,
+      "unit_price": 625.0,
+      "amount": 1250.0
+    }
+  ],
+  "subtotal": 8146.0,
+  "tax": 1466.28,
+  "total": 9612.28,
+  "tax_rate": 18,
+  "discount": null,
+  "shipping": null
+}

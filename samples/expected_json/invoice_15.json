@@ -1,0 +1,33 @@
+{
+  "vendor": "Summit Auto Parts",
+  "invoice_number": "SAP-7788",
+  "invoice_date": "2026-10-17",
+  "due_date": null,
+  "currency": null,
+  "line_items": [
+    {
+      "description": "Brake Pads Set",
+      "quantity": 2,
+      "unit_price": 64.0,
+      "amount": 128.0
+    },
+    {
+      "description": "Oil Filter",
+      "quantity": 4,
+      "unit_price": 9.75,
+      "amount": 39.0
+    },
+    {
+      "description": "Spark Plug",
+      "quantity": 8,
+      "unit_price": 4.2,
+      "amount": 33.6
+    }
+  ],
+  "subtotal": null,
+  "tax": 20.06,
+  "total": 220.66,
+  "tax_rate": null,
+  "discount": null,
+  "shipping": null
+}

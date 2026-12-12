@@ -1,0 +1,27 @@
+{
+  "vendor": "ABC Supplies",
+  "invoice_number": "INV-2041",
+  "invoice_date": "2026-11-18",
+  "due_date": "2026-12-18",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Widgets",
+      "quantity": 4,
+      "unit_price": 10.0,
+      "amount": 40.0
+    },
+    {
+      "description": "Cables",
+      "quantity": 2,
+      "unit_price": 7.5,
+      "amount": 15.0
+    }
+  ],
+  "subtotal": 55.0,
+  "tax": 9.9,
+  "total": 64.9,
+  "tax_rate": 18,
+  "discount": null,
+  "shipping": null
+}

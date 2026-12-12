@@ -1,0 +1,92 @@
+{
+  "invoice_01": {
+    "overall": "Valid",
+    "failing_checks": [],
+    "file_type": "pdf"
+  },
+  "invoice_02": {
+    "overall": "Valid",
+    "failing_checks": [],
+    "file_type": "pdf"
+  },
+  "invoice_03": {
+    "overall": "Valid",
+    "failing_checks": [],
+    "file_type": "pdf"
+  },
+  "invoice_04": {
+    "overall": "Valid",
+    "failing_checks": [],
+    "file_type": "pdf"
+  },
+  "invoice_05": {
+    "overall": "Valid",
+    "failing_checks": [],
+    "file_type": "png"
+  },
+  "invoice_06": {
+    "overall": "Valid",
+    "failing_checks": [],
+    "file_type": "png"
+  },
+  "invoice_07": {
+    "overall": "Valid",
+    "failing_checks": [],
+    "file_type": "jpg"
+  },
+  "invoice_08": {
+    "overall": "Valid",
+    "failing_checks": [],
+    "file_type": "scanned_pdf"
+  },
+  "invoice_09": {
+    "overall": "Error",
+    "failing_checks": [
+      "Total"
+    ],
+    "file_type": "pdf"
+  },
+  "invoice_10": {
+    "overall": "Error",
+    "failing_checks": [
+      "Line 2"
+    ],
+    "file_type": "png"
+  },
+  "invoice_11": {
+    "overall": "Warning",
+    "failing_checks": [
+      "Missing field: invoice_number"
+    ],
+    "file_type": "pdf"
+  },
+  "invoice_12": {
+    "overall": "Warning",
+    "failing_checks": [
+      "Total"
+    ],
+    "file_type": "jpg"
+  },
+  "invoice_13": {
+    "overall": "Error",
+    "failing_checks": [
+      "Subtotal"
+    ],
+    "file_type": "pdf"
+  },
+  "invoice_14": {
+    "overall": "Error",
+    "failing_checks": [
+      "Date: invoice_date"
+    ],
+    "file_type": "pdf"
+  },
+  "invoice_15": {
+    "overall": "Warning",
+    "failing_checks": [
+      "Missing field: currency",
+      "Missing field: subtotal"
+    ],
+    "file_type": "png"
+  }
+}

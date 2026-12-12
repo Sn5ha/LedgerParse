@@ -1,0 +1,27 @@
+{
+  "vendor": "Evergreen Organics",
+  "invoice_number": "EO-0932",
+  "invoice_date": "31/02/2026",
+  "due_date": null,
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Organic Rice 5kg",
+      "quantity": 8,
+      "unit_price": 410.0,
+      "amount": 3280.0
+    },
+    {
+      "description": "Cold-pressed Oil 1L",
+      "quantity": 4,
+      "unit_price": 360.0,
+      "amount": 1440.0
+    }
+  ],
+  "subtotal": 4720.0,
+  "tax": 236.0,
+  "total": 4956.0,
+  "tax_rate": 5,
+  "discount": null,
+  "shipping": null
+}

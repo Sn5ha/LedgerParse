@@ -1,0 +1,27 @@
+{
+  "vendor": "Nimbus Cloud Services",
+  "invoice_number": "NCS-10492",
+  "invoice_date": "2026-09-30",
+  "due_date": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": 1,
+      "unit_price": null,
+      "amount": 420.0
+    },
+    {
+      "description": "Backup storage 500GB",
+      "quantity": 2,
+      "unit_price": null,
+      "amount": 70.0
+    }
+  ],
+  "subtotal": 490.0,
+  "tax": null,
+  "total": 490.0,
+  "tax_rate": null,
+  "discount": null,
+  "shipping": null
+}

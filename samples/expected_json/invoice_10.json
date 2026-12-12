@@ -1,0 +1,33 @@
+{
+  "vendor": "Lotus Textiles",
+  "invoice_number": "LT-2209",
+  "invoice_date": "2026-11-09",
+  "due_date": "2026-12-09",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Cotton Fabric (m)",
+      "quantity": 25,
+      "unit_price": 140.0,
+      "amount": 3500.0
+    },
+    {
+      "description": "Silk Scarf",
+      "quantity": 6,
+      "unit_price": 520.0,
+      "amount": 3320.0
+    },
+    {
+      "description": "Thread Spools",
+      "quantity": 10,
+      "unit_price": 35.0,
+      "amount": 350.0
+    }
+  ],
+  "subtotal": 7170.0,
+  "tax": 860.4,
+  "total": 8030.4,
+  "tax_rate": 12,
+  "discount": null,
+  "shipping": null
+}

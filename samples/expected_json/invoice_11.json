@@ -1,0 +1,27 @@
+{
+  "vendor": "Harborline Supplies",
+  "invoice_number": null,
+  "invoice_date": "2026-08-14",
+  "due_date": "2026-09-13",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Rope 30m",
+      "quantity": 4,
+      "unit_price": 32.0,
+      "amount": 128.0
+    },
+    {
+      "description": "Life Jacket",
+      "quantity": 6,
+      "unit_price": 45.5,
+      "amount": 273.0
+    }
+  ],
+  "subtotal": 401.0,
+  "tax": 24.06,
+  "total": 425.06,
+  "tax_rate": 6,
+  "discount": null,
+  "shipping": null
+}

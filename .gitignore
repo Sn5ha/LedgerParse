@@ -1,0 +1,25 @@
+# secrets / local config
+.env
+*.pem
+*.key
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# temporary uploads or exports (the app deletes uploads itself; this is a safety net)
+tmp/
+uploads/
+invoice_*/
+*.csv
+!samples/**/*.csv

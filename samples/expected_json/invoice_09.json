@@ -1,0 +1,27 @@
+{
+  "vendor": "Pioneer Office Mart",
+  "invoice_number": "POM-1120",
+  "invoice_date": "2026-10-20",
+  "due_date": "2026-11-19",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Office Chair",
+      "quantity": 2,
+      "unit_price": 3450.0,
+      "amount": 6900.0
+    },
+    {
+      "description": "Desk Lamp",
+      "quantity": 3,
+      "unit_price": 799.0,
+      "amount": 2397.0
+    }
+  ],
+  "subtotal": 9297.0,
+  "tax": 1673.46,
+  "total": 11020.46,
+  "tax_rate": 18,
+  "discount": null,
+  "shipping": null
+}

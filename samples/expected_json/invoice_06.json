@@ -1,0 +1,33 @@
+{
+  "vendor": "Bluebird Cafe Supplies",
+  "invoice_number": "8841",
+  "invoice_date": "2026-12-03",
+  "due_date": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Coffee Beans 1kg",
+      "quantity": 3,
+      "unit_price": 18.0,
+      "amount": 54.0
+    },
+    {
+      "description": "Paper Cups Pack",
+      "quantity": 5,
+      "unit_price": 6.4,
+      "amount": 32.0
+    },
+    {
+      "description": "Napkins Bulk",
+      "quantity": 2,
+      "unit_price": 11.5,
+      "amount": 23.0
+    }
+  ],
+  "subtotal": 109.0,
+  "tax": 7.63,
+  "total": 116.63,
+  "tax_rate": null,
+  "discount": null,
+  "shipping": null
+}

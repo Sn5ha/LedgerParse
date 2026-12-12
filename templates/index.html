@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invoice Data Extractor</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body data-max-mb="{{ max_mb }}">
+  <header class="site-header">
+    <div class="wrap">
+      <h1>Invoice Data Extractor</h1>
+      <p>OCR and rule-based validation for accounts-payable review</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- ===================== PAGE 1: UPLOAD ===================== -->
+    <section id="upload-view" class="card narrow">
+      <h2>Upload an invoice</h2>
+
+      <label id="dropzone" class="dropzone" for="file-input">
+        <input id="file-input" type="file" accept=".pdf,.jpg,.jpeg,.png" hidden>
+        <strong>Drag and drop a file here</strong>
+        <span>or click to browse</span>
+        <small>Supported: PDF, JPG, JPEG, PNG &middot; max {{ max_mb }} MB</small>
+      </label>
+      <p id="file-name" class="file-name" hidden></p>
+
+      <div class="divider"><span>or paste invoice text</span></div>
+
+      <label for="text-input" class="sr-only">Invoice text</label>
+      <textarea id="text-input" rows="8" maxlength="50000"
+                placeholder="Paste the text of an invoice here..."></textarea>
+      <p class="hint">If you provide both a file and text, the file is used.</p>
+
+      <div class="actions">
+        <button id="extract-btn" class="btn primary" type="button">Extract Data</button>
+        <span id="spinner" class="spinner-wrap" hidden role="status">
+          <span class="spinner" aria-hidden="true"></span> Processing&hellip;
+        </span>
+      </div>
+      <p id="upload-error" class="message error" role="alert" hidden></p>
+    </section>
+
+    <!-- ===================== PAGE 2: REVIEW ===================== -->
+    <section id="review-view" hidden>
+      <div class="toolbar">
+        <button id="back-btn" class="btn" type="button">&larr; New invoice</button>
+        <span id="method-badge" class="badge"></span>
+      </div>
+
+      <div class="panels">
+        <!-- left: original -->
+        <div class="card">
+          <h2>Original invoice</h2>
+          <div id="preview" class="preview"></div>
+          <details class="raw">
+            <summary>Show extracted text</summary>
+            <pre id="raw-text"></pre>
+          </details>
+        </div>
+
+        <!-- right: editable fields -->
+        <div class="card">
+          <h2>Extracted information</h2>
+          <p class="hint">Fields marked <span class="flag">Check</span> were missing or uncertain. Edit anything, then press Revalidate.</p>
+
+          <div class="grid">
+            <div class="field wide" data-key="vendor"><label for="f-vendor">Vendor</label><input id="f-vendor" data-field="vendor" type="text" autocomplete="off"></div>
+            <div class="field" data-key="invoice_number"><label for="f-invoice_number">Invoice number</label><input id="f-invoice_number" data-field="invoice_number" type="text" autocomplete="off"></div>
+            <div class="field" data-key="currency"><label for="f-currency">Currency</label><input id="f-currency" data-field="currency" type="text" maxlength="3" placeholder="INR" autocomplete="off"></div>
+            <div class="field" data-key="invoice_date"><label for="f-invoice_date">Invoice date</label><input id="f-invoice_date" data-field="invoice_date" type="text" placeholder="YYYY-MM-DD" autocomplete="off"></div>
+            <div class="field" data-key="due_date"><label for="f-due_date">Due date</label><input id="f-due_date" data-field="due_date" type="text" placeholder="YYYY-MM-DD" autocomplete="off"></div>
+          </div>
+
+          <h3>Line items</h3>
+          <div class="table-scroll">
+            <table class="items">
+              <thead><tr><th>Description</th><th>Qty</th><th>Unit price</th><th>Amount</th><th><span class="sr-only">Remove</span></th></tr></thead>
+              <tbody id="items-body"></tbody>
+            </table>
+          </div>
+          <button id="add-item-btn" class="btn small" type="button">+ Add line</button>
+
+          <div class="grid totals">
+            <div class="field" data-key="subtotal"><label for="f-subtotal">Subtotal</label><input id="f-subtotal" data-field="subtotal" type="text" inputmode="decimal" autocomplete="off"></div>
+            <div class="field" data-key="discount"><label for="f-discount">Discount</label><input id="f-discount" data-field="discount" type="text" inputmode="decimal" autocomplete="off"></div>
+            <div class="field" data-key="shipping"><label for="f-shipping">Shipping / charges</label><input id="f-shipping" data-field="shipping" type="text" inputmode="decimal" autocomplete="off"></div>
+            <div class="field" data-key="tax_rate"><label for="f-tax_rate">Tax rate (%)</label><input id="f-tax_rate" data-field="tax_rate" type="text" inputmode="decimal" autocomplete="off"></div>
+            <div class="field" data-key="tax"><label for="f-tax">Tax</label><input id="f-tax" data-field="tax" type="text" inputmode="decimal" autocomplete="off"></div>
+            <div class="field" data-key="total"><label for="f-total">Total</label><input id="f-total" data-field="total" type="text" inputmode="decimal" autocomplete="off"></div>
+          </div>
+
+          <div class="actions">
+            <button id="revalidate-btn" class="btn primary" type="button">Revalidate</button>
+            <button id="export-btn" class="btn" type="button">Export CSV</button>
+          </div>
+          <p id="review-error" class="message error" role="alert" hidden></p>
+        </div>
+      </div>
+
+      <!-- validation results -->
+      <section class="card" aria-live="polite">
+        <div class="results-head">
+          <h2>Validation results</h2>
+          <span id="overall" class="status"></span>
+        </div>
+        <div class="table-scroll">
+          <table class="results">
+            <thead><tr><th>Status</th><th>Check</th><th>Expected</th><th>Actual</th><th>Difference</th><th>Explanation</th></tr></thead>
+            <tbody id="results-body"></tbody>
+          </table>
+        </div>
+        <div id="skipped" class="skipped" hidden>
+          <h3>Not verified (not enough information)</h3>
+          <ul id="skipped-list"></ul>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">Files are processed in memory/temporary storage and deleted immediately. Nothing is stored.</footer>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

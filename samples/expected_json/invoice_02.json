@@ -1,0 +1,39 @@
+{
+  "vendor": "Sunrise Stationers Pvt Ltd",
+  "invoice_number": "SS/2026/0457",
+  "invoice_date": "2026-10-05",
+  "due_date": "2026-11-04",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "A4 Paper Ream",
+      "quantity": 10,
+      "unit_price": 285.0,
+      "amount": 2850.0
+    },
+    {
+      "description": "Ball Pens Box",
+      "quantity": 6,
+      "unit_price": 120.5,
+      "amount": 723.0
+    },
+    {
+      "description": "Stapler",
+      "quantity": 3,
+      "unit_price": 95.0,
+      "amount": 285.0
+    },
+    {
+      "description": "File Folders",
+      "quantity": 12,
+      "unit_price": 18.75,
+      "amount": 225.0
+    }
+  ],
+  "subtotal": 4083.0,
+  "tax": 734.94,
+  "total": 4817.94,
+  "tax_rate": 18,
+  "discount": null,
+  "shipping": null
+}
